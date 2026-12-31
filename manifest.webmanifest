@@ -1,0 +1,9 @@
+{
+  "name": "NBA Betting Assistant",
+  "short_name": "NBA Assistant",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "Asistente personal para organizar análisis NBA."
+}
