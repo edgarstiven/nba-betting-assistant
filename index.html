@@ -1,0 +1,105 @@
+<!doctype html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<meta name="theme-color" content="#101827">
+
+<meta name="description" content="Asistente personal para organizar análisis NBA.">
+
+<link rel="manifest" href="manifest.webmanifest">
+
+<link rel="stylesheet" href="styles.css">
+
+<title>NBA Betting Assistant</title>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="eyebrow">ANÁLISIS PERSONAL</div>
+
+<h1>NBA Betting Assistant</h1>
+
+<p>Tu panel para preparar revisiones responsables.</p>
+
+</header>
+
+<main>
+
+<section class="panel">
+
+<h2>Lista fija de jugadores</h2>
+
+<p class="muted">Verifica siempre equipo, disponibilidad y mercado antes de considerar una selección.</p>
+
+<ul class="players">
+
+<li><b>Lakers</b><span>Luka Dončić · puntos<br>Austin Reaves · puntos<br>Walker Kessler · rebotes</span></li>
+
+<li><b>Spurs</b><span>Victor Wembanyama · puntos/rebotes<br>Stephon Castle · puntos</span></li>
+
+<li><b>Trail Blazers</b><span>Deni Avdija · puntos/rebotes<br>Donovan Clingan · rebotes</span></li>
+
+<li><b>Suns</b><span>Devin Booker · puntos<br>Collin Gillespie · asistencias</span></li>
+
+<li><b>Knicks</b><span>Mikal Bridges · puntos/rebotes alternativos</span></li>
+
+<li><b>76ers (condicional)</b><span>Tyrese Maxey · puntos<br>VJ Edgecombe · rebotes</span></li>
+
+<li><b>Condicional</b><span>Jaylen Brown · puntos solo si LeBron James o Joel Embiid descansan</span></li>
+
+</ul>
+
+</section>
+
+<section class="panel">
+
+<h2>Preparar análisis del día</h2>
+
+<p class="muted">Los botones abren ChatGPT con las instrucciones. No consultan datos deportivos automáticamente.</p>
+
+<button id="conservative">Combinada conservadora</button>
+
+<button id="normal" class="secondary">Combinada normal</button>
+
+<button id="review" class="secondary">Revisar partidos y lista</button>
+
+</section>
+
+<section class="panel">
+
+<h2>Reglas del asistente</h2>
+
+<ul>
+
+<li>Usar exclusivamente la lista fija.</li>
+
+<li>Confirmar calendario, roster, lesiones, titulares y minutos.</li>
+
+<li>Revisar estadísticas recientes y cuotas reales de Appuesta.</li>
+
+<li>No forzar picks: si no hay fundamento o valor, no apostar.</li>
+
+<li>No hay garantías ni apuestas automáticas.</li>
+
+</ul>
+
+</section>
+
+</main>
+
+<footer>NBA Betting Assistant · Herramienta de apoyo, no una casa de apuestas.</footer>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
